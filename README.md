@@ -6,11 +6,13 @@ Aplikasi web PHP satu file (`index.php`) untuk mencatat dan memantau deadline tu
 
 **Desktop**
 
-<img src="screenshots/desktop.png" alt="Tampilan desktop: statistik, deadline terdekat, form, dan daftar tugas" width="860">
+<img width="1280" height="1905" alt="desktop" src="https://github.com/user-attachments/assets/fcf0bf5f-5e99-4371-8365-3b96e7bf6682" />
 
-**Mobile** (kolom tersusun ke bawah)
 
-<img src="screenshots/mobile.png" alt="Tampilan mobile: statistik, form, dan kartu tugas" width="300">
+**Mobile**
+
+<img width="375" height="3957" alt="mobile" src="https://github.com/user-attachments/assets/781638fa-11fc-430b-822b-591799db3255" />
+
 
 ## Masalah & pengguna
 
